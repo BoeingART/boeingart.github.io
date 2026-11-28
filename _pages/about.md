@@ -55,6 +55,14 @@ Second author
 - Constructed a deep convolutional neural network (CNN) visual model to automatically extract high-level features from SEM microscopic images of polymer blends.
 - Enabled rapid automatic characterization of miscibility and related material properties, replacing inefficient manual analysis workflows.
 
+## Personal Projects
+
+### [ChemDraw Add-in for Mac](https://github.com/BoeingART/chemdraw-add-in-for-mac)
+
+I developed this add-in to keep chemical structures editable in Word, PowerPoint, and Excel for Mac. Double-click a pasted structure to reopen it in ChemDraw, then press ⌘S to update the drawing in the original document.
+
+<img class="project-overview" src="{{ '/assets/img/chemdraw-add-in-for-mac.jpg' | relative_url }}" loading="lazy" alt="ChemDraw Add-in for Mac showing how to paste, edit, and update chemical structures in Microsoft Office">
+
 ## Skills
 
 - **Programming:** Python (PyTorch, Scikit-learn, Numpy, Pandas), C++ (basic), SQL, Linux/Bash, Git
@@ -62,6 +70,8 @@ Second author
 
 ## Honors & Awards
 
+- RSC Rising Star, 6th RSC PreDoc Symposium, 2026
+- National Scholarship, 2026
 - Participant, 74th Lindau Nobel Laureate Meeting, 2025
 - Best Poster Award, Nature Conference on Automation for Chemistry, 2025
 - Best Poster Award, International Conference of Computational Organic-synthesis Catalysis, 2025

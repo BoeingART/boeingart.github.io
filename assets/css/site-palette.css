@@ -129,6 +129,13 @@ img.profile {
   width: fit-content;
 }
 
+.project-overview {
+  aspect-ratio: auto 1440 / 675;
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
 /* One reversible progress value draws both paths from the number's top-left. */
 @property --publication-frame-progress {
   syntax: "<number>";

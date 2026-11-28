@@ -57,6 +57,14 @@ latest_posts:
 - 构建深度卷积神经网络（CNN）视觉模型，实现对聚合物 SEM 微观图像的大规模特征自动提取。
 - 完成材料相容性等核心物理性质的快速自动表征，替代传统低效的人工分析流程。
 
+## 个人项目
+
+### [ChemDraw Add-in for Mac](https://github.com/BoeingART/chemdraw-add-in-for-mac)
+
+我开发了这款插件，让粘贴到 Mac 版 Word、PowerPoint 和 Excel 中的化学结构可以继续编辑。双击文档中的结构即可回到 ChemDraw 修改，按 ⌘S 保存后，原文档中的结构图会同步更新。
+
+<img class="project-overview" src="{{ '/assets/img/chemdraw-add-in-for-mac.jpg' | relative_url }}" loading="lazy" alt="ChemDraw Add-in for Mac 项目介绍，展示在 Office 中粘贴化学结构、双击编辑和保存更新的流程">
+
 ## 个人技能
 
 - **编程与开发：** Python（熟练使用 PyTorch、Scikit-learn、Numpy、Pandas 等），C++（基础），SQL，Linux/Bash，Git
@@ -64,6 +72,8 @@ latest_posts:
 
 ## 学术活动与个人荣誉
 
+- RSC Rising Star，第六届 RSC PreDoc Symposium，2026
+- 国家奖学金，2026
 - 第 74 届林岛诺贝尔奖获得者大会青年科学家代表，2025
 - Best Poster Award at Nature Conference on Automation for Chemistry，2025
 - Best Poster Award at International Conference of Computational Organic-synthesis Catalysis，2025
